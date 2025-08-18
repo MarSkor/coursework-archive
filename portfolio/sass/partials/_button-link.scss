@@ -1,0 +1,170 @@
+.button-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 0 20px 0;
+}
+
+.intro-wrap {
+  max-width: 50%;
+}
+
+.alone-btn {
+  position: relative;
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-contact {
+  text-decoration: none;
+}
+
+.btn,
+.link,
+.send-btn,
+.link a {
+  color: $text-primary;
+  font-family: $font-base;
+}
+
+.btn-primary {
+  text-transform: lowercase;
+  text-decoration: none;
+  padding: 6px 40px;
+  outline: 3px solid $secondary;
+  background: none;
+  cursor: pointer;
+  z-index: 1;
+  position: relative;
+  transition: 0.1s ease-in;
+  -moz-transition: 0.1s ease-in;
+  -webkit-transition: 0.1s ease-in;
+}
+
+.btn-primary:hover {
+  color: $background;
+}
+
+.btn-primary:before {
+  content: "";
+  z-index: -1;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  position: absolute;
+  background: $secondary;
+  top: 100%;
+  transition: top 0.12s ease-in;
+}
+.btn-primary:hover:before {
+  top: 0;
+}
+
+.link-animated {
+  display: inline-block;
+}
+
+.link-animated::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0.5px;
+  background: $white;
+  transition: 0.3s;
+}
+
+.link-animated:hover::after {
+  width: 100%;
+}
+
+.links-wrap a {
+  text-decoration: none;
+  border-bottom: 2.5px $green dotted;
+  color: $text-primary;
+}
+
+.links-wrap a:hover {
+  color: $secondary;
+  transition: all 0.5s;
+}
+
+.fa-angle-right {
+  color: $secondary;
+}
+
+.fa-chevron-up {
+  color: $white;
+  padding: 15px 15px;
+  background-color: $dark-yellow;
+  border-radius: 50%;
+  font-size: 24px;
+}
+
+.fa-chevron-up:hover {
+  background-color: $dark-yellow-hover;
+  transition: all 0.5s;
+}
+
+.fa-github {
+  color: white;
+  font-size: 24px;
+}
+
+.fa-paper-plane {
+  padding-right: 10px;
+  font-size: 25px;
+  color: $icon-contact;
+}
+
+.fa-hand-point-down {
+  font-size: 30px;
+  color: $secondary;
+  padding-bottom: 20px;
+}
+
+.link a {
+  color: $secondary;
+  text-decoration: none;
+  padding-left: 4px;
+}
+
+.link a:hover {
+  color: $text-primary;
+  transition: all 0.5s;
+}
+
+.contact-link {
+  color: $link;
+  text-decoration: none;
+}
+
+.to-top {
+  margin: 0 auto;
+  text-align: center;
+  padding: 80px 0 20px 0;
+  margin-bottom: -35px;
+}
+
+.top-pd {
+  padding-top: 0px;
+}
+
+@media screen and(max-width: 767px) {
+  .intro-wrap {
+    max-width: 100%;
+  }
+
+  .alone-btn {
+    width: 100%;
+    margin-top: -60px;
+    padding-bottom: 70px;
+  }
+  .logo-icons-web {
+    display: none;
+  }
+}
+
+.icon-wrap{
+  margin-right: 6px;
+}

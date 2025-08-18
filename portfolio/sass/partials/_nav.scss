@@ -1,0 +1,180 @@
+.logo img {
+  height: 35px;
+}
+
+nav {
+  padding-top: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 998;
+}
+
+.nav-wrap.sticky {
+  background: $nav;
+  transition: 0.5s;
+  top: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .nav-wrap {
+    width: 100%;
+    position: fixed;
+    padding: 0 10px;
+    z-index: 5;
+  }
+}
+
+nav ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: inline-flex;
+  transition: all 0.8s;
+}
+
+nav ul li a {
+  font-family: $font-base;
+  color: $text-primary;
+  padding: 20px;
+  display: block;
+  text-decoration: none;
+  text-transform: lowercase;
+}
+
+nav li a {
+  transition: all 0.5s ease;
+}
+
+.nav-link-deco {
+  color: $secondary;
+}
+
+.nav-link-hover:hover {
+  color: $secondary;
+}
+
+/* NAV TOGGLER
+  inspiration for X animation:
+  https://codepen.io/angeladelise/pen/NWGWmPZ
+  ------------------------------*/
+
+.toggle-label {
+  width: 2em;
+  height: 0.2em;
+  background-color: $text-primary;
+  position: absolute;
+  cursor: pointer;
+
+  &::before,
+  &::after {
+    content: "";
+    width: 2em;
+    height: 0.2em;
+    background-color: $text-primary;
+    position: absolute;
+    display: block;
+    color: $nav-toggle;
+    transition: all 0.5s var(--animation-curve);
+  }
+
+  &::before {
+    top: -250%;
+    left: 0%;
+    transform: rotateZ(0deg);
+    transform-origin: left top;
+  }
+
+  &::after {
+    bottom: -250%;
+    left: 0%;
+    transform: rotateZ(0deg);
+    transform-origin: left bottom;
+  }
+}
+
+#nav-toggle:checked ~ .toggle-label::before {
+  content: "";
+  background-color: $nav-toggle;
+  transform: rotatez(31deg);
+  left: 15%;
+}
+
+#nav-toggle:checked ~ .toggle-label::after {
+  content: "";
+  background-color: $nav-toggle;
+  transform: rotatez(-31deg);
+  left: 15%;
+}
+
+#nav-toggle:checked ~ .toggle-label {
+  background-color: $nav;
+}
+
+#nav-toggle ~ .toggle-label {
+  transition: all 0.6s var(--animation-curve);
+}
+
+#nav-toggle {
+  display: none;
+}
+
+.nav-toggle {
+  padding: 5px;
+  cursor: pointer;
+  display: none;
+}
+
+@media screen and(max-width: 767px) {
+  .nav-wrap {
+    width: 100%;
+    position: fixed;
+    background-color: $nav;
+    z-index: 6;
+  }
+
+  .nav-toggle {
+    display: block;
+    padding-right: 30px;
+    margin-top: -10px;
+  }
+
+  nav {
+    min-height: 60px;
+  }
+
+  nav ul {
+    background-color: $nav;
+    position: absolute;
+    width: 100%;
+    height: calc(100vh - 60px);
+    left: 0;
+    top: 60px;
+    flex-direction: column;
+    align-items: center;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.6s;
+    z-index: 999;
+  }
+
+  nav ul li {
+    width: 100%;
+    text-align: center;
+    padding-top: 90px;
+  }
+
+  nav ul li a {
+    padding: 15px;
+  }
+
+  nav a:active {
+    color: $secondary;
+  }
+
+  nav ul.open {
+    max-height: 100vh;
+    overflow: visible;
+    transition: all 0.5s;
+  }
+}

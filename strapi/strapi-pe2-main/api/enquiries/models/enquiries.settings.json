@@ -1,0 +1,56 @@
+{
+  "kind": "collectionType",
+  "collectionName": "enquiries",
+  "info": {
+    "name": "Enquiries",
+    "description": ""
+  },
+  "options": {
+    "increments": true,
+    "timestamps": true,
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "arrival_date": {
+      "type": "string",
+      "default": "e.g. 10th August 2021",
+      "required": true
+    },
+    "departure_date": {
+      "type": "string",
+      "default": "e.g. 20th August 2021",
+      "required": false
+    },
+    "name_of_establishment": {
+      "type": "string"
+    },
+    "first_name": {
+      "type": "string"
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "phone_number": {
+      "type": "biginteger"
+    },
+    "email": {
+      "type": "email"
+    },
+    "additional_comment": {
+      "type": "text"
+    },
+    "number_of_guests": {
+      "type": "integer",
+      "max": 8,
+      "min": 1,
+      "required": true
+    },
+    "arrival": {
+      "type": "date"
+    },
+    "departure": {
+      "type": "date"
+    }
+  }
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="keywords" content="portfolio, front-end developer, HTML, SCSS, JavaScript, website, web design services" />
+    <meta name="description" content="Hi I'm Martine, and first of all I have to give a huge thanks to you for checking out my portfolio page. I am a front-end developer based in Norway."/>
+    <meta name="author" content="Martine S. Skorbakk">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martine Skorbakk | Contact</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon/favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="./images/favicon/favicon-16x16.png?v=2">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Allerta+Stencil&family=Roboto:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body>
+<div class="background">
+    <header>
+        <!-- navigation bar start -->
+        <div class="nav-wrap" id="intro">
+            <section class="container">
+                <nav class="navbar">
+                    
+                        <a href="index.html" class="logo" id="home" >
+                            <img src="./images/logo/logo.png" alt="logo">
+                        </a>
+
+                        <ul>
+                            <li><a class="nav-link-hover" href="index.html"><span class="nav-link-deco">{ </span>Home<span class="nav-link-deco"> }</span></a></li>
+                            <li><a class="nav-link-hover" href="./index.html#about"><span class="nav-link-deco">{ </span>About<span class="nav-link-deco"> }</span></a></li>
+                            <li><a class="nav-link-hover" href="portfolio.html"><span class="nav-link-deco">{ </span>Portfolio<span class="nav-link-deco"> }</span></a></li>
+                            <li><a class="nav-link-hover" href="contact.html"><span class="nav-link-deco">{ </span>Contact<span class="nav-link-deco"> }</span></a></li>
+                        </ul>
+
+
+                        <div class="nav-toggle">
+                            <input type="checkbox" id="nav-toggle">
+                            <label class="toggle-label" for="nav-toggle"></label>
+                        </div>
+                </nav>
+            </section>
+        </div>
+        <!-- navigation bar end -->
+    </header>
+
+    <section class="section-container">
+        <div class="container" >
+            <div class="contact-content-wrap">
+                <div class="contact-content">
+                    <h2>Get in touch</h2>
+                    <p>Now that you have heard from me, I'd love to hear from you! 
+                    Whether you have a question or just feel like saying hi, don't hesitate. </p>
+                    <p>Fill out my form or shoot an email over at <a class="contact-link link-animated" href="mailto:marty99skor@gmail.com">marty99skor@gmail.com</a></p>
+                </div>
+            </div>
+
+                
+
+                <form class="form-container"  action="https://getform.io/f/75107cb8-b47f-4b33-a2d8-218fc0a92ad9" method="POST" autocomplete="off">
+
+                    <div class="form-control">
+                        <div class="input-control">
+                            <input type="text" class="input" name="first_name" required />
+                            <label for="first_name">First Name</label>
+                        </div>
+                    </div>
+
+                    <div class="form-control">
+                        <div class="input-control input-float">
+                            <input type="text" class="input" name="last_name" required />
+                            <label for="last_name">Last Name</label>
+                        </div>
+                    </div>
+
+                    <div class="form-control">
+                        <div class="input-control input-width">
+                            <input type="email" class="input  input-email" name="email" placeholder="" required />
+                            <label for="email">Email</label>
+                        </div>
+                        
+                        
+                    </div>
+
+                    <div class="form-control">
+                        <div class="input-control input-width">
+                            <textarea name="message" class="input-text" required></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                    </div>
+                   
+                    <div class="btn-wrap">
+                        <button type="submit" class="btn-primary send-btn">Send Message</button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+</div>
+
+    <!-----------FOOTER----------->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrap">
+                <div class="footer__text"> &copy; Copyright 2021 - MSS</div>
+                <div class="footer__link link"> <i class="fab fa-github"></i><a href="https://github.com/MarSkor" target="_blank" title="Github">https://github.com/MarSkor</a></div>
+            </div>
+        </div>    
+    </footer>
+
+   
+    <script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
+    <script src="./js/nav.js"></script>
+    <script src="./js/smoothScroll.js"></script>
+    <script src="./js/stickyNav.js"></script>
+</body>
+</html>

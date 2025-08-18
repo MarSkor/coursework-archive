@@ -1,0 +1,8 @@
+{
+    "provider": "cloudinary",
+    "providerOptions": {
+        "cloud_name": "doligyowp",
+        "api_key": "568382859934786",
+        "api_secret": "ZPgTWIGF5kPIGeG0dwZunSC-fiQ"
+    }
+}

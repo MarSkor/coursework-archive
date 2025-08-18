@@ -1,0 +1,46 @@
+$background: rgb(0, 17, 16);
+$footer: rgb(14, 67, 57);
+$nav: rgba(0, 10, 10, 0.946);
+$nav-toggle: rgb(2, 177, 101);
+
+$secondary-heading-h3: rgb(252, 183, 45);
+$secondary: rgb(250, 167, 0);
+$text-primary: rgb(221, 221, 221);
+$text-faded: rgba(5, 255, 188, 0.35);
+$text-faded-header: rgba(211, 255, 236, 0.809);
+$h1-heading: rgb(77, 91, 90);
+$heading-green: rgb(179, 255, 218);
+$heading-green-faded: rgba(179, 255, 218, 0.529);
+$heading: rgb(0, 255, 144);
+$icon-contact: rgb(16, 153, 117);
+$dot: $secondary;
+$link-portfolio: $heading;
+$portfolio-line: $heading-green;
+
+$green: rgba(30, 218, 168, 0.755);
+$green-input: rgb(0, 34, 32);
+$input-border: $heading;
+$text-faded: rgba(5, 255, 188, 0.35);
+$dark-yellow: rgb(194, 134, 12);
+$dark-yellow-hover: rgba(128, 86, 1, 0.994);
+$black: rgb(0, 0, 0);
+$grey-100: rgba(143, 143, 143, 0.515);
+$white: rgb(255, 255, 255);
+
+$scrollbar: $black;
+$scrollbar-hover: rgb(138, 138, 138);
+$scrollbar-thumb: rgba(0, 174, 98, 0.953);
+$link: rgb(1, 201, 114);
+
+$loader-background: rgb(0, 7, 5);
+
+$font-heading: "Allerta Stencil", sans-serif;
+$font-base: "Roboto", sans-serif;
+
+:root {
+  --input-border: rgb(124, 124, 124);
+  --input-focus-h: 164;
+  --input-focus-s: 81.1%;
+  --input-focus-l: 33.1%;
+  --animation-curve: cubic-bezier(1, 0, 0, 1);
+}
