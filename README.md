@@ -16,5 +16,3 @@ Parts of some front-end development course work from 2019-2021
 - **Folder:** `/portfolio_v1`
 - **Description:** the project needs to be updated before a live preview is added.
 - **Currently no live preview**
-
-- https://fed-portfolio-v1.netlify.app/
